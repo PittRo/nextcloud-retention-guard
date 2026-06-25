@@ -1,0 +1,11 @@
+{
+	"name": "hundh/retention_guard",
+	"description": "Nextcloud app that removes last_used from content below protected files and folders.",
+	"type": "project",
+	"license": "AGPL-3.0-only",
+	"autoload": {
+		"psr-4": {
+			"OCA\\RetentionGuard\\": "lib/"
+		}
+	}
+}
